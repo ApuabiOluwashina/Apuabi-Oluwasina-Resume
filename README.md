@@ -43,6 +43,8 @@ Across my roles, the models and systems I've built have improved forecast accura
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1F3864?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
@@ -55,7 +57,7 @@ Across my roles, the models and systems I've built have improved forecast accura
 | AI techniques | RAG, prompt engineering, LLM integration for analytics, semantic search |
 | Visualisation and BI | Power BI, Tableau, Metabase, Excel (advanced) |
 | Databases and cloud | PostgreSQL, MySQL, Microsoft Azure (AI Services), AWS, Google Cloud (BigQuery) |
-| Software and platforms | JavaScript, HTML/CSS, Google Apps Script, internal tool and CRM development |
+| Software and platforms | JavaScript, PHP, HTML/CSS, WordPress, Google Apps Script, internal tool and CRM development |
 | Low-code automation | Microsoft Power Apps, Power Automate |
 | ERP and CRM | SAP S/4HANA, Microsoft Dynamics 365, Salesforce, HubSpot, Zoho |
 | Project management | Jira, Microsoft Project, PRINCE2 |
